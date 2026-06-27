@@ -1,0 +1,25 @@
+# Secrets / auth / session state  — NEVER commit
+.env
+.env.*
+!.env.example
+*auth*.json
+*cookies*.json
+*login_state*.json
+*_keys.json
+
+# Scraped data outputs
+*.csv
+*.xlsx
+*.xls
+*.json
+progress.txt
+*.log
+debug_page.html
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
